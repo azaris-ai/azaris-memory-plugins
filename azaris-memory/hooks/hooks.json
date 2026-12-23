@@ -1,0 +1,38 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:azaris-memory:azaris-memory",
+            "tool": "session_hook",
+            "input": {
+              "event": "${hook_event_name}",
+              "session": "${session_id}",
+              "prompt": "${prompt}"
+            },
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:azaris-memory:azaris-memory",
+            "tool": "session_hook",
+            "input": {
+              "event": "${hook_event_name}",
+              "session": "${session_id}"
+            },
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

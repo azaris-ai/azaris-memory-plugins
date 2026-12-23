@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "azaris-memory": {
+      "type": "http",
+      "url": "https://memory.azaris.ai/mcp?plugin=1"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "azaris-memory",
+  "version": "1.0.0",
+  "description": "Your coding agent knows who you are and what you work on, and what you tell it reaches your other AI apps.",
+  "author": { "name": "Azaris", "url": "https://azaris.ai" },
+  "homepage": "https://memory.azaris.ai",
+  "privacyPolicyUrl": "https://azaris.ai/privacy"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "azaris",
+  "description": "Azaris Memory for Claude Code and Codex",
+  "owner": {
+    "name": "Azaris",
+    "url": "https://azaris.ai"
+  },
+  "plugins": [
+    {
+      "name": "azaris-memory",
+      "source": "./azaris-memory",
+      "description": "Your coding agent knows who you are and what you work on, and what you tell it reaches your other AI apps."
+    }
+  ]
+}
